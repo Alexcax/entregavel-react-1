@@ -1,0 +1,8 @@
+* { box-sizing: border-box; }
+body { margin: 0; background: #eff6ff; color: #163254; font-family: system-ui, sans-serif; }
+header, footer { padding: 1.5rem; background: #102d50; color: white; text-align: center; }
+h1, h2, p { margin-top: 0; }
+h1 { margin-bottom: 0; }
+main { max-width: 46rem; padding: 2rem 1rem; margin: auto; display: grid; gap: 1rem; }
+.card, section { background: white; border: 1px solid #cadcf4; border-radius: 1rem; padding: 1.25rem; }
+.card p, ul { margin-bottom: 0; }
